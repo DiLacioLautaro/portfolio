@@ -10,7 +10,7 @@ Sitio personal de **Lautaro Di Lacio**, Desarrollador Full Stack .NET con +5 añ
 
 - **Experiencia:** SWS Services (ERP web y app móvil para distribuidoras de agua y soda), Baufest para Cencosud (retail) y Voolkia para Mercado Libre.
 - **Proyectos propios:** [SousChef](https://souschefvirtual.com), una plataforma en producción para reposteras con asistente de IA, y [Golden Classic](https://github.com/DiLacioLautaro/golden-classic), una plataforma de progreso físico y posing para culturismo clásico, en fase de pruebas.
-- **Stack:** las tecnologías que manejo, filtrables por categoría y separadas en principales y complementarias.
+- **Stack:** las tecnologías que manejo, filtrables por categoría y separadas en principales y complementarias. Incluye Azure (Azure SQL, Service Bus) y Jenkins usados en Cencosud, Kafka, AWS (Lambda, CloudWatch) en SousChef y Python (FastAPI, Django, pandas) en proyectos.
 - **Contacto** y descarga del CV.
 
 ## Cómo está hecho
